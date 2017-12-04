@@ -1,0 +1,7 @@
+**Sources for facts used in Power of Irma Story:  **
+  
+"unprecedented event": http://www.gainesville.com/news/20170908/irma-outlook-hurricane-over-north-central-fla-monday  
+
+Timing of storm, percent of customers out of power: http://www.gainesville.com/news/20170910/live-hurricane-irma-coverage-from-gainesville  
+  
+"Tree City": http://www.gainesville.com/news/20100113/26-years-as-tree-city-usa  
