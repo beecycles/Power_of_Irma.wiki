@@ -5,3 +5,5 @@
 Timing of storm, percent of customers out of power: http://www.gainesville.com/news/20170910/live-hurricane-irma-coverage-from-gainesville  
   
 "Tree City": http://www.gainesville.com/news/20100113/26-years-as-tree-city-usa  
+
+Cost of power lines: https://www.wuft.org/news/2017/10/31/city-commissioners-discuss-transferring-gainesville-power-lines-underground/
