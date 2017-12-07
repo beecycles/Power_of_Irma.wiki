@@ -1,4 +1,4 @@
-**Sources for facts used in Power of Irma Story:  **
+**Sources for facts used in Power of Irma Story:**  
   
 "unprecedented event": http://www.gainesville.com/news/20170908/irma-outlook-hurricane-over-north-central-fla-monday  
 
