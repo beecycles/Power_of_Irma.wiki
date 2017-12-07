@@ -6,4 +6,4 @@ Timing of storm, percent of customers out of power: http://www.gainesville.com/n
   
 "Tree City": http://www.gainesville.com/news/20100113/26-years-as-tree-city-usa  
 
-Cost of power lines: https://www.wuft.org/news/2017/10/31/city-commissioners-discuss-transferring-gainesville-power-lines-underground/
+Cost of power lines: https://www.wuft.org/news/2017/10/31/city-commissioners-discuss-transferring-gainesville-power-lines-underground/ & updated with info directly from Mayor Lauren Poe  
