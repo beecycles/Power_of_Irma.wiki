@@ -10,4 +10,6 @@ Timing of storm, percent of customers out of power: http://www.gainesville.com/n
   
 Irma records: http://www.gainesville.com/news/20170911/irma-set-records-luckily-late-weakening-dampened-its-power  
   
+Demographic & income data by zip code: http://www.city-data.com/zipmaps/Gainesville-Florida.html  
+  
 Cost of power lines: https://www.wuft.org/news/2017/10/31/city-commissioners-discuss-transferring-gainesville-power-lines-underground/ & updated with info directly from Mayor Lauren Poe  
