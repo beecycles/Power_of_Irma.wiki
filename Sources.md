@@ -13,3 +13,6 @@ Irma records: http://www.gainesville.com/news/20170911/irma-set-records-luckily-
 Demographic & income data by zip code: http://www.city-data.com/zipmaps/Gainesville-Florida.html  
   
 Cost of power lines: https://www.wuft.org/news/2017/10/31/city-commissioners-discuss-transferring-gainesville-power-lines-underground/ & updated with info directly from Mayor Lauren Poe  
+  
+City of Gainesville FreeConnect assistance program: http://www.gainesville.com/news/20160824/city-offering-funds-to-connect-to-water-sewer  
+  
